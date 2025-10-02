@@ -237,9 +237,7 @@ Sometimes the packages that you have asked pip to install are
 incompatible because you have been too strict when you specified the
 package version.
 
-In our first example both `package_coffee` and `package_tea` have been
-_pinned_ to use specific versions
-(`package_coffee==0.44.1 package_tea==4.3.0`).
+In the example above, both `package_coffee` and `package_tea` have been pinned to specific versions (`package_coffee==0.44.1b0` and `package_tea==4.3.0`).
 
 To find a version of both `package_coffee` and `package_tea` that depend on
 the same version of `package_water`, you might consider:
